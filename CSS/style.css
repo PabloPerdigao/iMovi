@@ -2,5 +2,63 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: 'Lato', sans-serif;
 }
 
+.bg-primary-color {
+    background-color: #FFF;
+}
+
+.bg-condary-color {
+    background-color: #ece8ea;
+}
+
+.bg-dark-color {
+    color: #050505;
+}
+
+.primary-color {
+    color: #050505;
+}
+
+.seconary-color {
+    color: #7a7a7a;
+}
+
+/* NAVBAR */
+
+#navbar {
+    border-bottom: 1px solid #7a7a7a;
+}
+
+#navbar a:hover {
+    color: #7a7a7a;
+}
+
+#navbar a.active {
+    border-bottom: 1px solid #050505 ;
+}
+
+.navbar-brand {
+    display: flex;
+}
+
+.navbar-brand img {
+    width: 40px;
+}
+
+.navbar-brand span {
+    font-weight: 700;
+    font-size: 1.5rem;
+    margin-left: .5em;
+}
+
+#navbar-items .navbar-nav {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+#navbar-itemms .nav-item {
+    margin: 0 1em;
+}
